@@ -1,6 +1,7 @@
 import {
   getOptionalBooleanInput,
   getOptionalMultilineInput,
+  getOptionalSecretInput,
   getOptionalStringInput,
 } from "./utils.js";
 
@@ -33,7 +34,7 @@ export function getCliNetworkInputs(): CliNetworkInputs {
     proxyHost: getOptionalStringInput("proxy-host"),
     proxyPort: getOptionalStringInput("proxy-port"),
     proxyUser: getOptionalStringInput("proxy-user"),
-    proxyPass: getOptionalStringInput("proxy-password"),
+    proxyPass: getOptionalSecretInput("proxy-password"),
   };
 }
 

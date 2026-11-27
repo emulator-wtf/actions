@@ -1,5 +1,6 @@
 import {
   getOptionalBooleanInput,
+  getOptionalSecretInput,
   getOptionalStringInput,
 } from "../lib/utils.js";
 import {
@@ -26,7 +27,7 @@ export function getInvokeSessionInputs(): InvokeSessionInputs {
   const emulatorConfigInputs = getEmulatorConfigInputs();
 
   return {
-    token: getOptionalStringInput("api-token"),
+    token: getOptionalSecretInput("api-token"),
     outputsDir: getOptionalStringInput("outputs-dir"),
     outputs: getOptionalStringInput("outputs"),
     recordVideo: getOptionalBooleanInput("record-video"),
