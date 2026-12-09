@@ -4,4 +4,8 @@
 # - "Made `thingamajig` faster, read more [here](https://example.com)."
 #
 # (Markdown is supported and encouraged)
-unreleased: []
+unreleased:
+- |
+  Maintenance: bumped default `ew-cli` version to 1.6.2.
+- |
+  New: `maestro run` in the action now supports `--other-files` for pushing additional files to the emulator before the flows run.
