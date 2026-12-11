@@ -1,6 +1,8 @@
 import {
   getOptionalBooleanInput,
   getOptionalMultilineInput,
+  getOptionalSecretInput,
+  getOptionalSecretKeyValueInput,
   getOptionalStringInput,
 } from "../lib/utils.js";
 import {
@@ -56,7 +58,7 @@ export function getInvokeInputs(): InvokeInputs {
   const emulatorConfigInputs = getEmulatorConfigInputs();
 
   return {
-    token: getOptionalStringInput("api-token"),
+    token: getOptionalSecretInput("api-token"),
     appApk: getOptionalStringInput("app"),
     testApk: getOptionalStringInput("test"),
     libraryTestApk: getOptionalStringInput("library-test"),
@@ -73,7 +75,7 @@ export function getInvokeInputs(): InvokeInputs {
 
     additionalApks: getOptionalMultilineInput("additional-apks"),
     environmentVariables: getOptionalMultilineInput("environment-variables"),
-    secretEnvironmentVariables: getOptionalMultilineInput(
+    secretEnvironmentVariables: getOptionalSecretKeyValueInput(
       "secret-environment-variables",
     ),
 
