@@ -1,0 +1,1 @@
+import{f as t,d as a,j as i}from"./utils-ROg6_pUU.js";import{g as o,a as r}from"./shared-inputs-DpyCk-JW.js";function s(){const s=o(),d=r();return{token:i("api-token"),outputsDir:t("outputs-dir"),outputs:t("outputs"),recordVideo:a("record-video"),maxTimeLimit:t("max-time-limit"),adbEnabled:a("adb"),adbBinary:t("adb-binary"),...s,...d}}export{s as g};
