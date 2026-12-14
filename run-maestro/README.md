@@ -27,7 +27,7 @@ jobs:
       - name: Build app
         run: ./gradlew assembleDebug
       - name: Run Maestro flows
-        uses: emulator-wtf/actions/run-maestro@v1.2.7
+        uses: emulator-wtf/actions/run-maestro@v1.3.0
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           workspace: .maestro
@@ -101,7 +101,7 @@ can use the `devices` input to do so:
 
 ```yaml
       - name: Run Maestro flows
-        uses: emulator-wtf/actions/run-maestro@v1.2.7
+        uses: emulator-wtf/actions/run-maestro@v1.3.0
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           workspace: .maestro
@@ -118,7 +118,7 @@ Pick flows by path with `flows`, or by Maestro tags with `include-tags` and
 
 ```yaml
       - name: Run Maestro smoke flows
-        uses: emulator-wtf/actions/run-maestro@v1.2.7
+        uses: emulator-wtf/actions/run-maestro@v1.3.0
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           workspace: .maestro
@@ -135,7 +135,7 @@ This runs every top-level flow in the workspace except `slow.yaml`:
 
 ```yaml
       - name: Run Maestro flows
-        uses: emulator-wtf/actions/run-maestro@v1.2.7
+        uses: emulator-wtf/actions/run-maestro@v1.3.0
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           workspace: .maestro
@@ -154,7 +154,7 @@ files under `/sdcard/Android/data/<app package>/`.
 
 ```yaml
       - name: Run Maestro flows
-        uses: emulator-wtf/actions/run-maestro@v1.2.7
+        uses: emulator-wtf/actions/run-maestro@v1.3.0
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           workspace: .maestro
@@ -171,7 +171,7 @@ for anything sensitive, those are kept out of logs and the results UI:
 
 ```yaml
       - name: Run Maestro flows
-        uses: emulator-wtf/actions/run-maestro@v1.2.7
+        uses: emulator-wtf/actions/run-maestro@v1.3.0
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           workspace: .maestro
@@ -189,7 +189,7 @@ the outputs in `build/test-results`:
 
 ```yaml
       - name: Run Maestro flows
-        uses: emulator-wtf/actions/run-maestro@v1.2.7
+        uses: emulator-wtf/actions/run-maestro@v1.3.0
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           workspace: .maestro
@@ -204,7 +204,7 @@ one with the rest of the flows:
 
 ```yaml
       - name: Run Maestro flows
-        uses: emulator-wtf/actions/run-maestro@v1.2.7
+        uses: emulator-wtf/actions/run-maestro@v1.3.0
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           workspace: .maestro
@@ -220,7 +220,7 @@ Re-run failed flows up to 2 more times. Repeat attempts run in parallel:
 
 ```yaml
       - name: Run Maestro flows
-        uses: emulator-wtf/actions/run-maestro@v1.2.7
+        uses: emulator-wtf/actions/run-maestro@v1.3.0
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           workspace: .maestro
