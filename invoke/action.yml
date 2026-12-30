@@ -19,7 +19,7 @@ inputs:
     required: false
   file-cache-ttl:
     description: >-
-      Max time to keep cached files in the backend followed by a unit (d, h, m or s), with the maximum value being 90d
+      Max time to keep cached files in the backend followed by a unit (d, h, m or s), with the maximum value being 7d
       and minimum value being 5m (default: 1h)
     required: false
   file-cache:
@@ -102,7 +102,7 @@ inputs:
     required: false
   # Test outputs
   record-video:
-    description: 'Set to true to record video of the test run'
+    description: 'Set to false to disable recording a video of the test run (default: true)'
     required: false
   with-coverage:
     description: 'Set to true to collect coverage files and save them to <outputs-dir>'
