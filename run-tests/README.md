@@ -70,7 +70,7 @@ jobs:
 | `testcase-duration-hint`       | Hint the average runtime for each test case with a duration (e.g. 10s or 150ms). Defaults to 10s. Used when historical runtime data is missing.                              |
 | `num-uniform-shards`           | Set to a number larger than 1 to randomly split your tests into multiple shards to be executed in parallel                                                                   |
 | `num-shards`                   | Set to a number larger than 1 to split your tests into multiple shards based on test counts to be executed in parallel                                                       |
-| `record-video`                 | Set to true to record a video of the test run. Defaults to false.                                                                                                            |
+| `record-video`                 | Set to false to disable recording a video of the test run. Defaults to true.                                                                                                 |
 | `with-coverage`                | Set to true to collect coverage files and save them to `outputs-dir`                                                                                                         |
 | `directories-to-pull`          | Directories to pull from device and store in `outputs-dir`, one per line                                                                                                     |
 | `dns-server`                   | DNS server(s) to use for the emulator, one per line. Can specify up to 4 servers. If not specified, the emulator will use default DNS servers.                               |
@@ -89,8 +89,8 @@ jobs:
 
 ### Run tests with multiple device profiles
 
-By default emulator.wtf runs tests on a Pixel2-like emulator with API 27
-(Android 8.1). If you want to run on a different version or device profile you
+By default emulator.wtf runs tests on a Pixel7-like emulator with API 30
+(Android 11). If you want to run on a different version or device profile you
 can use the `devices` input to do so:
 
 ```yaml
