@@ -31,7 +31,7 @@ jobs:
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           app: app/build/outputs/apk/debug/app-debug.apk
-          test: app/build/outputs/apk/androidTest/app-debug-androidTest.apk
+          test: app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
           outputs-dir: build/test-results
       - name: Publish test report
         uses: mikepenz/action-junit-report@v6
@@ -99,7 +99,7 @@ can use the `devices` input to do so:
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           app: app/build/outputs/apk/debug/app-debug.apk
-          test: app/build/outputs/apk/androidTest/app-debug-androidTest.apk
+          test: app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
           devices: |
             model=NexusLowRes,version=23
             model=Pixel2,version=27
@@ -119,7 +119,7 @@ app persisted state between each run. Read more about orchestrator
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           app: app/build/outputs/apk/debug/app-debug.apk
-          test: app/build/outputs/apk/androidTest/app-debug-androidTest.apk
+          test: app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
           use-orchestrator: true
           clear-package-data: true
 ```
@@ -136,7 +136,7 @@ results (one or more `.exec` or `.ec` files) in the path specified by
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           app: app/build/outputs/apk/debug/app-debug.apk
-          test: app/build/outputs/apk/androidTest/app-debug-androidTest.apk
+          test: app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
           with-coverage: true
           outputs-dir: build/test-results
 ```
@@ -153,7 +153,7 @@ the outputs from each shard in a separate folder under `build/test-results`:
         with:
           api-token: ${{ secrets.EW_API_TOKEN }}
           app: app/build/outputs/apk/debug/app-debug.apk
-          test: app/build/outputs/apk/androidTest/app-debug-androidTest.apk
+          test: app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
           num-shards: 3
           outputs-dir: build/test-results
 ```
